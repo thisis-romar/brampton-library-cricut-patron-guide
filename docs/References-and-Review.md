@@ -9,7 +9,7 @@
 
 ## References
 
-The complete written reference register, including full addresses for a printed copy, is on page 13 of the [v1.9 guide](../guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf). Each tool page identifies its sources by title.
+The complete written reference register, including full addresses for a printed copy, is on page 13 of the [v1.10 guide](../guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf). Each tool page identifies its sources by title.
 
 - [Brampton Library Makerspaces](https://www.bramptonlibrary.ca/programs-and-services/services/makerspaces)
 - [Cricut Maker 5 Quick Start Guide](https://help.cricut.com/hc/en-us/articles/42864937152279-Cricut-Maker-5-Quick-Start-Guide)

@@ -1,6 +1,6 @@
 # Patron guide documentation
 
-Start with the [v1.9 Cricut Maker 5 PDF](../guide/Brampton_Library_Cricut_Tool_Guide_V1.9_Patron_Draft.pdf).
+Start with the [v1.10 Cricut Maker 5 PDF](../guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf).
 
 - [Print and cut](Print-and-Cut.md): artwork files, colour laser print, registration and physical test.
 - [References and staff review](References-and-Review.md): review checklist, official sources and attribution.

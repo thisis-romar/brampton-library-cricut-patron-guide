@@ -4,10 +4,12 @@ An independent Cricut Maker 5 handout for makerspace patrons at Brampton Library
 
 ## Start here
 
-- [Read the Library handout (December 11, 2026)](guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf). It covers ten tools, with original tutorial thumbnails, video QR codes, and links to Cricut’s written instructions.
+- [Read the Library handout (December 11, 2026)](guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf). It covers eleven tools, with original tutorial thumbnails, video QR codes, and links to Cricut’s written instructions.
 - [Browse the tool index online](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Index).
 
 ## Cricut files: choose the one for your workflow
+
+**08 Foil Transfer Tool:** [US Letter supplement](labels/Foil_Transfer_08_US_Letter.pdf) or [Print Then Cut PNG](labels/Foil_Transfer_08_Print_Then_Cut_300dpi.png). It adds six copies of label 08 without changing the original sticker plates.
 
 | What you want to do | Full-colour logo | Monochrome |
 | --- | --- | --- |

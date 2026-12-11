@@ -1,11 +1,11 @@
 # Brampton Library Cricut patron guide
 
-An independent Cricut Maker 5 guide and sample tool labels by [Romar Johnson](https://github.com/thisis-romar), prepared for staff review at Brampton Library’s Four Corners Branch. This is not an official Library publication. The sticker numbers refer to this guide, not Library asset tags.
+An independent Cricut Maker 5 guide and sample tool labels prepared as a handout for makerspace patrons at Brampton Library’s Four Corners Branch. This is not an official Library publication. The sticker numbers refer to this guide, not Library asset tags.
 
 ## Start here
 
-- [Read the patron guide (V1.10)](guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf). It covers ten tools, with original tutorial thumbnails, video QR codes, and links to Cricut’s written instructions.
-- [See the sticker plate and photo key](guide/Brampton_Library_Cricut_Tool_Guide_V1.10_Patron_Draft.pdf#page=14). Page 14 previews all 60 tool labels and one Library logo sample. Page 15 matches each sticker ID to a tool photo.
+- [Read the Library handout (December 11, 2026)](guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf). It covers ten tools, with original tutorial thumbnails, video QR codes, and links to Cricut’s written instructions.
+- [See the sticker plate and photo key](guide/Brampton_Library_Four_Corners_Cricut_Handout_2026-12-11.pdf#page=14). Page 14 previews all 60 tool labels and one Library logo sample. Page 15 matches each sticker ID to a tool photo.
 - [Browse the tool index online](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki/Tool-Index).
 
 ## Cricut files: choose the one for your workflow

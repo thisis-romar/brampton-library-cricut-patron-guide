@@ -13,3 +13,5 @@ The guide has ten tool pages with linked original video thumbnails and tutorial 
 Romar Johnson prepared the guide as an independent patron. Brampton Library and GitHub marks, Cricut branding and third-party YouTube thumbnails retain their respective ownership. This repository is publicly viewable as an independent staff-review draft. No third-party asset license or permission to imply endorsement is granted. Do not redistribute as an official Library document.
 
 See the [documentation home](docs/README.md) for the versioned reference notes.
+
+[Browse the GitHub Wiki](https://github.com/thisis-romar/brampton-library-cricut-patron-guide/wiki).

@@ -1,0 +1,13 @@
+# Brampton Library Cricut patron guide
+
+An unsolicited Cricut Maker 5 tool guide and optional sticker samples, prepared independently by [Romar Johnson](https://github.com/thisis-romar) for Brampton Library staff review. This draft is not commissioned, endorsed, or published by the Library. Tool IDs are local to the guide, not Library asset tags.
+
+- [Patron guide PDF, v1.5](guide/Brampton_Library_Cricut_Tool_Guide_V1.5_Patron_Draft.pdf)
+- [Print and cut instructions](docs/Print-and-Cut.md)
+- [Written sources and staff-review checklist](docs/References-and-Review.md)
+
+The guide has ten tool pages with linked original video thumbnails and tutorial QR codes, along with named references and printable URLs. Confirm the current procedure and equipment with staff. Do not apply labels to library equipment without approval.
+
+## Credits and distribution
+
+Romar Johnson prepared the guide as an independent patron. Brampton Library and GitHub marks, Cricut branding and third-party YouTube thumbnails retain their respective ownership. Repository access is private; no broader publication or third-party asset license is granted. Do not redistribute as an official Library document.

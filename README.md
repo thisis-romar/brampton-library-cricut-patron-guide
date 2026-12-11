@@ -2,7 +2,7 @@
 
 An unsolicited Cricut Maker 5 tool guide and optional sticker samples, prepared independently by [Romar Johnson](https://github.com/thisis-romar) for Brampton Library staff review. This draft is not commissioned, endorsed, or published by the Library. Tool IDs are local to the guide, not Library asset tags.
 
-- [Patron guide PDF, v1.6](guide/Brampton_Library_Cricut_Tool_Guide_V1.6_Patron_Draft.pdf)
+- [Patron guide PDF, v1.7](guide/Brampton_Library_Cricut_Tool_Guide_V1.7_Patron_Draft.pdf)
 - [Print and cut instructions](docs/Print-and-Cut.md)
 - [Written sources and staff-review checklist](docs/References-and-Review.md)
 

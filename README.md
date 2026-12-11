@@ -11,3 +11,5 @@ The guide has ten tool pages with linked original video thumbnails and tutorial 
 ## Credits and distribution
 
 Romar Johnson prepared the guide as an independent patron. Brampton Library and GitHub marks, Cricut branding and third-party YouTube thumbnails retain their respective ownership. Repository access is private; no broader publication or third-party asset license is granted. Do not redistribute as an official Library document.
+
+The [documentation home](docs/README.md) is in the repository so the guide can stay private.
